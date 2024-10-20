@@ -33,6 +33,8 @@ Coming Soon
 ## MacOS
 Version 1.0 - [Click to Download](https://github.com/SharpyUK08/FaceFitPro/blob/de3f5055ed721ecff88c2abd7b953d9155c7303d/MacOS/FaceFitPro_v1.0.app.zip)
 
+To install, extract the zip file, and drag the app file into your applications folder using Finder. 
+
 ## Linux
 Coming Soon
 
