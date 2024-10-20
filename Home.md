@@ -25,6 +25,17 @@ FaceFitPro is an application designed to assist professionals in conducting face
 * Only MacOS has been tested and uploaded.
 * Currently, you need Microsoft Word installed for generating the PDFs. This will be changed in later versions. 
 
+# Installing the Application
+
+## Windows
+Coming Soon
+
+## MacOS
+Version 1.0 - [Click to Download](https://github.com/SharpyUK08/FaceFitPro/blob/de3f5055ed721ecff88c2abd7b953d9155c7303d/MacOS/FaceFitPro_v1.0.app.zip)
+
+## Linux
+Coming Soon
+
 # Using the Application
 
 ## Starting a Test
