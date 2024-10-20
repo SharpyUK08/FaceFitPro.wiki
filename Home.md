@@ -28,6 +28,9 @@ FaceFitPro is an application designed to assist professionals in conducting face
 # Using the Application
 
 ## Starting a Test
+
+<img width="863" alt="Screenshot 2024-10-20 at 09 40 37" src="https://github.com/user-attachments/assets/7d432f7e-e853-4066-a560-40978866fd19">
+
 * Click on Start Test from the main menu.
 * Fill in the Test Subject Information:
  > * Name
@@ -43,6 +46,9 @@ FaceFitPro is an application designed to assist professionals in conducting face
 * Enter the band number (1, 2, or 3) when prompted.
 * The application will inform you of the initial sprays and sprays required every 30 seconds.
 
+<img width="372" alt="Screenshot 2024-10-20 at 09 41 58" src="https://github.com/user-attachments/assets/f52fed06-d031-4c19-94db-f1c68a2f6fe3">
+
+
 ## Performing the Fit Test
 
 * Start the test and follow the exercises:
@@ -57,11 +63,16 @@ FaceFitPro is an application designed to assist professionals in conducting face
 * The progress bar and timers will guide you through the process.
 * Spray Reminders will alert you when to apply the solution.
 
+<img width="863" alt="Screenshot 2024-10-20 at 09 42 32" src="https://github.com/user-attachments/assets/b6a460c8-33a8-4c22-a635-924db091dc05">
+
 ## Generating Reports
 
 * After completing the test, review the Results.
 * Click on Generate Report to create a PDF report.
 * The report will be saved in the specified Report Directory.
+
+<img width="863" alt="Screenshot 2024-10-20 at 09 49 17" src="https://github.com/user-attachments/assets/2bfa8c0f-8e2e-4f8e-8846-c1285b8c0712">
+
 
 # Configuration
 
