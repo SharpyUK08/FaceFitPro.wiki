@@ -25,3 +25,111 @@ FaceFitPro is an application designed to assist professionals in conducting face
 * Only MacOS has been tested and uploaded.
 * Currently, you need Microsoft Word installed for generating the PDFs. This will be changed in later versions. 
 
+# Using the Application
+
+## Starting a Test
+* Click on Start Test from the main menu.
+* Fill in the Test Subject Information:
+ > * Name
+>  * Employee ID
+>  * Department
+>  * Tester Name
+>  * Mask Make, Model, and Size
+>  * PPE Details
+ * Proceed to the Sensitivity Test.
+
+## Conducting the Sensitivity Test
+* Follow the on-screen instructions to determine the Sensitivity Band.
+* Enter the band number (1, 2, or 3) when prompted.
+* The application will inform you of the initial sprays and sprays required every 30 seconds.
+
+## Performing the Fit Test
+
+* Start the test and follow the exercises:
+> * Normal Breathing
+> * Deep Breathing
+> * Head Side to Side
+> * Head Up and Down
+> * Talking (Rainbow Passage)
+> * Bending Over
+> * Final Normal Breathing
+* Each exercise lasts 60 seconds.
+* The progress bar and timers will guide you through the process.
+* Spray Reminders will alert you when to apply the solution.
+
+## Generating Reports
+
+* After completing the test, review the Results.
+* Click on Generate Report to create a PDF report.
+* The report will be saved in the specified Report Directory.
+
+# Configuration
+
+## Settings
+
+Access the Settings tab to adjust:
+
+* Template File: Choose a custom Word template for reports.
+* Report Directory: Set the folder where reports will be saved.
+* Licenses: View software licenses and acknowledgments.
+
+## Custom Templates
+
+You can create custom templates to personalize the reports.
+
+Steps to Create a Custom Template:
+
+1. Open Microsoft Word or LibreOffice Writer.
+2. Design your report layout.
+3. Use Mergefields for data fields in the format «FieldName».
+4. Available field names include:
+
+`Name`
+`Employee_ID`
+`Department`
+`Tester_Name`
+`Mask_Make`
+`Mask_Model`
+`Mask_Size`
+`PPE_Details`
+`Date_of_Test`
+`Next_Test_Due`
+`Clean_Shaven`
+`Medically_Fit`
+`Not_Smoked_Eaten`
+`Visual_Check`
+`Donning`
+`Pre_Use_Fit_Check`
+`Band_1_Tick`
+`Band_2_Tick`
+`Band_3_Tick`
+`Normal_Breathing`
+`Deep_Breathing`
+`Head_Side_To_Side`
+`Head_Up_and_Down`
+`Talking`
+`Bending_Over`
+`Final_Normal_Breathing`
+`Reveal_Test_Result`
+`Overall_Pass`
+`Test_Subject_Signature`
+`Tester_Signature`
+
+5. Save the template as a .docx file.
+6. In the application, navigate to Settings and select your custom template.
+
+# Support
+
+For issues or feature requests, please open an [issue](https://github.com/SharpyUK08/FaceFitPro/issues) on GitHub.
+
+## Acknowledgments
+
+* Pillow: For image handling.
+* python-docx: For Word document manipulation.
+* docx2pdf: For converting Word documents to PDF.
+* Tkinter: For the GUI framework.
+
+**Thank you for using FaceFitPro to assist with your face fit testing needs!**
+
+
+
