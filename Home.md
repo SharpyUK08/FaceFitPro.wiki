@@ -100,6 +100,8 @@ Access the Settings tab to adjust:
 
 You can create custom templates to personalize the reports.
 
+<img width="598" alt="Screenshot 2024-10-21 at 10 11 32" src="https://github.com/user-attachments/assets/62822942-3b2f-44d2-a7a3-dfb235daf934">
+
 Steps to Create a Custom Template:
 
 1. Open Microsoft Word or LibreOffice Writer.
