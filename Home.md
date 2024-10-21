@@ -16,7 +16,6 @@ FaceFitPro is an application designed to assist professionals in conducting face
 * Guided Test Process: Step-by-step guidance through the sensitivity and fit tests.
 * Automated Timing: Built-in timers for exercises with progress indicators.
 * Customizable Reports: Generate PDF reports using customizable Word templates.
-* Data Management: Stores test data and results for record-keeping.
 * Cross-Platform Compatibility: Runs on Windows, macOS, and Linux.
 * Configurable Settings: Adjust settings such as template files and report directories.
 
